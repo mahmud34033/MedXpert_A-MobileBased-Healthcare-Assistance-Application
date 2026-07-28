@@ -87,5 +87,3 @@ The final application successfully integrates multiple healthcare services into 
 * Live telemedicine integration
 * AI-powered symptom assistance
 * Electronic Health Record (EHR) support
-
-এই sectionটা recruiter-দের কাছে খুব attractive লাগে, কারণ এটা দেখায় **তুমি শুধু কী বানিয়েছ তা না, কেন ওই প্রযুক্তি বা design choice নিয়েছ সেটাও বুঝো**। এটা একটা student project-কে আরও mature ও professional portfolio project হিসেবে উপস্থাপন করে।
